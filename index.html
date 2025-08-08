@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+      // exo1: une fonction qui prend deux nombres et retourne leur somme
+      /*
+        let a = Number(prompt("Veuillez entrer un premier nombre:"))
+        let b = Number(prompt("Veuillez entrer un deuxieme nombre:"))
+        let somme = addition(a, b)
+
+    function addition(a, b){
+        console.log(" la somme de ces nombres est: ")
+        return a + b
+        
+    }
+        console.log(somme) 
+    */
+    // une fonction qui prend l'année de naissance et retourne l'âge actuel 
+       /*  
+    function CalculAge() {
+        const AnneeEncours = new Date().getFullYear()
+        const AnneeDeNAissance = Number(prompt("Entrez votre année de naissance:"))
+
+        if(isNaN(AnneeDeNAissance)){
+            alert("Erreur: Veuillez Entrer un nombre Valide!")
+            return CalculAge()
+        }
+        const Age = AnneeEncours - AnneeDeNAissance
+        if (Age < 0){
+            alert("Votre année de Naissance de doit pas supérieur a votre l'Année en cours!")
+            return null
+        }
+        alert (`Votre âge Actuel est de : ${Age} ans`)
+        return Age
+    }
+    CalculAge()
+*/
+  // une fonction qui prend une liste de nombre et retourne la moyenne
+ /*
+        function CalculDeLaMoyenn(){
+            let somme = 0
+            const nombreDeValeurs = 5
+            for (let i = 1; i <= nombreDeValeurs; i++){
+                let nombre = Number(prompt(`Entrez le nombre ${i}/${nombreDeValeurs}:`))
+
+                while (isNaN(nombre)){
+                    nombre = Number(prompt(`Nommbre invalide! Entrez un nombre ${i}/${nombreDeValeurs}:`))
+                }
+                somme += nombre
+            }
+            const moyenne = somme / nombreDeValeurs
+            return moyenne;
+        }
+        const moyenne = CalculDeLaMoyenn()
+        alert(`La moyenne des 5 nombres est: ${moyenne.toFixed(2)}`)
+     */  
+    // une fonction qui inverse une chaine de caractrère 
+
+    /*
+    function inversionChaine(chaine){
+        return chaine.split('').reverse().join('')
+    }
+    function Inversion() {
+        const input = prompt("Entrez le texte a inverser  :")
+        if (input === null) {
+            alert("OPération annulée!")
+            return
+        }
+       const chaineInverser = inversionChaine(input)
+       alert (`Résultat: ${chaineInverser}`)
+       console.log("chaine de départ:", input)
+       console.log("chaine Inverser:", chaineInverser)
+       Inversion()
+    }
+    Inversion()
+    */
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
